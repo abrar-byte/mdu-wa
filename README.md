@@ -19,7 +19,7 @@ Buka `/telkomsel` atau klik **Telkomsel** pada halaman Tri. Halaman ini memiliki
 
 Masukkan satu nomor menggunakan angka saja. Jika nomor tidak diawali `0` atau `62`, awalan `0` ditambahkan otomatis. Pratinjau mengikuti isian dan menggunakan foto profil Telkomsel dari lampiran. Klik **Unduh PNG** untuk menyimpan area chat dengan resolusi 3×. Isian wajib yang kosong atau nomor yang tidak valid menonaktifkan unduhan. Seluruh pemrosesan tetap di browser.
 
-Pada hosting produksi, arahkan `/telkomsel` ke `index.html` agar tautan langsung dapat dibuka (Vite dev dan preview sudah mendukungnya).
+Konfigurasi `vercel.json` mengatur build Vite ke folder `dist` dan rewrite ke `index.html` agar `/telkomsel` dapat dibuka langsung atau di-refresh tanpa 404. Pastikan Root Directory proyek Vercel menunjuk ke folder yang berisi `package.json` dan `vercel.json`, lalu deploy ulang setelah konfigurasi ini masuk ke repository. Untuk hosting lain, atur fallback serupa (Vite dev dan preview sudah mendukungnya).
 
 ## Penggunaan
 
