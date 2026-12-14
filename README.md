@@ -13,6 +13,14 @@ npm run dev
 
 Buka alamat lokal yang ditampilkan Vite.
 
+## Generator Telkomsel
+
+Buka `/telkomsel` atau klik **Telkomsel** pada halaman Tri. Halaman ini memiliki nama default **Kak Amanda**, tanggal hari ini sesuai perangkat (ditampilkan sebagai `DD/MM/YYYY`), kuota default **paket 50GB 28 Hari**, dan nomor yang awalnya kosong.
+
+Masukkan satu nomor menggunakan angka saja. Jika nomor tidak diawali `0` atau `62`, awalan `0` ditambahkan otomatis. Pratinjau mengikuti isian dan menggunakan foto profil Telkomsel dari lampiran. Klik **Unduh PNG** untuk menyimpan area chat dengan resolusi 3×. Isian wajib yang kosong atau nomor yang tidak valid menonaktifkan unduhan. Seluruh pemrosesan tetap di browser.
+
+Pada hosting produksi, arahkan `/telkomsel` ke `index.html` agar tautan langsung dapat dibuka (Vite dev dan preview sudah mendukungnya).
+
 ## Penggunaan
 
 1. Masukkan hingga 10 nomor. Pisahkan dengan baris baru, koma, atau campuran keduanya.
