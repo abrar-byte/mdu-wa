@@ -4,6 +4,7 @@ import { toBlob } from 'html-to-image';
 import { ArrowDownToLine, ArrowUpRight, Check, ChevronRight, Image, Info, LoaderCircle, MessageSquare, RotateCcw, ShieldCheck, Sparkles } from 'lucide-react';
 import { EXAMPLE_NUMBERS, parseNumbers, formatNumbers, validateNumbers } from './message';
 import triProfile from './assets/tri-profile.png';
+import Telkomsel from './Telkomsel';
 import './style.css';
 
 function MessageImage({ numbers, username, quota, imageRef }) {
@@ -52,7 +53,7 @@ function App() {
     <header className="border-b border-[#e3e9e4] bg-white/90">
       <div className="mx-auto flex h-20 max-w-[1200px] items-center justify-between px-5 sm:px-10">
         <a href="./" className="flex items-center gap-3 no-underline text-inherit" aria-label="Tri Wa Generator beranda"><span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#27684c] text-white"><MessageSquare size={22} strokeWidth={1.8}/></span><span className="brand text-[18px] font-semibold tracking-tight sm:text-[21px]">Tri Wa Generator</span></a>
-        <span className="hidden items-center gap-2 rounded-full bg-[#f0f6f1] px-3 py-1.5 text-xs font-medium text-[#55725e] sm:flex"><span className="h-1.5 w-1.5 rounded-full bg-[#5a9b6f]"/> Ruang kecil untuk pesanmu</span>
+        <a href="/telkomsel" className="text-sm font-medium text-[#55725e]">Telkomsel <ArrowUpRight className="inline" size={14}/></a>
       </div>
     </header>
     <main className="mx-auto max-w-[1200px] px-5 pb-10 pt-10 sm:px-10 sm:pt-14">
@@ -106,4 +107,6 @@ function App() {
   </div>;
 }
 
-createRoot(document.getElementById('root')).render(<React.StrictMode><App/></React.StrictMode>);
+const isTelkomsel = window.location.pathname.replace(/\/$/, '') === '/telkomsel';
+if (isTelkomsel) document.title = 'Telkomsel Wa Generator';
+createRoot(document.getElementById('root')).render(<React.StrictMode>{isTelkomsel ? <Telkomsel/> : <App/>}</React.StrictMode>);
