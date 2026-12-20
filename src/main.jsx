@@ -14,8 +14,8 @@ function MessageImage({ numbers, username, quota, imageRef }) {
       <div>1. SMS dengan format INFO(spasi)KUOTA kirim ke 234</div>
       <div>2. Aplikasi Bima+</div>
       <div>3. USSD *888*8#</div>
-      <div>4. Triya (Asisten Virtual Tri Indonesia)</div>
-      <div>Sapa Triya di whatsapp 08999800123 atau channel lainnya, dan ketik “akun” untuk mengakses informasi nomor Tri. Semoga infonya membantu. Yuk, bantu isi survei kepuasan pelanggan melalui link <strong>bit.ly/3IDSocmedSurvey</strong> ini ya 😊.</div>
+      <div>4. Triva (Asisten Virtual Tri Indonesia)</div>
+      <div>Sapa Triva di whatsapp 08999800123 atau channel lainnya, dan ketik “akun” untuk mengakses informasi nomor Tri. Semoga infonya membantu. Yuk, bantu isi survei kepuasan pelanggan melalui link <strong>bit.ly/3IDSocmedSurvey</strong> ini ya 😊.</div>
       <div className="survey">Survei</div>
     </div>
     <div className="tri-avatar" aria-hidden="true">
